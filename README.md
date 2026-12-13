@@ -1,8 +1,8 @@
 <a href="https://rufussmith.com">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/rufussmith-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/rufussmith-light.svg">
-  <img alt="rufussmith.com" src="assets/rufussmith-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rufussmith-clear-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/rufussmith-clear-light.svg">
+  <img alt="rufussmith.com" src="assets/rufussmith-clear-dark.svg" width="100%">
 </picture>
 </a>
 
