@@ -2,7 +2,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="rufussmith.com" src="assets/header-dark.svg" width="100%">
+  <img alt="Rufus Smith: MEng Robotics &amp; AI at UCL. rufussmith.com" src="assets/header-dark.svg" width="100%">
 </picture>
 </a>
 
