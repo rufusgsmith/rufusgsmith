@@ -1,0 +1,334 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Rufus Smith: robotics and AI at UCL">
+<style>
+  .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+  .grid { font-size: 13px; fill: #fff; fill-opacity: 0.26; }
+  .t { font-size: 15px; font-weight: 700; fill: #fff; opacity: 0; transform-box: fill-box; transform-origin: center; animation: trail 9s linear infinite; }
+  .title { font-family: "Playfair Display", Georgia, "Times New Roman", serif; font-size: 96px; fill: #fff; letter-spacing: -1px; }
+  .sub { font-size: 20px; fill: #fff; fill-opacity: 0.92; }
+  .lid { animation: lid 10s ease-in-out infinite; }
+  .open { opacity: 0; transform-box: fill-box; transform-origin: center; animation: open 10s ease-in-out infinite; }
+  .pupil { animation: look 10s ease-in-out infinite; }
+  @keyframes trail { 0% { opacity: 1; transform: translateY(-3px) scale(1.6); } 11% { opacity: 0; transform: none; } 100% { opacity: 0; } }
+  @keyframes lid { 0%, 14% { opacity: 1; } 17%, 78% { opacity: 0; } 82%, 100% { opacity: 1; } }
+  @keyframes open {
+    0%, 14% { opacity: 0; transform: scaleY(0.08); }
+    15% { opacity: 1; transform: scaleY(0.08); }
+    20% { transform: scaleY(1); }
+    47% { transform: scaleY(1); } 49% { transform: scaleY(0.08); } 51% { transform: scaleY(1); }
+    76% { opacity: 1; transform: scaleY(1); }
+    80% { opacity: 1; transform: scaleY(0.08); }
+    81%, 100% { opacity: 0; transform: scaleY(0.08); }
+  }
+  @keyframes look {
+    0%, 22% { transform: none; }
+    30%, 36% { transform: translate(-32px, 4px); }
+    44%, 56% { transform: translate(30px, -6px); }
+    64%, 68% { transform: translate(8px, 8px); }
+    74%, 100% { transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8652B"/><stop offset="1" stop-color="#F28B30"/></linearGradient>
+  <radialGradient id="calm"><stop offset="0" stop-color="#EE7A2E" stop-opacity="0.9"/><stop offset="0.6" stop-color="#EE7A2E" stop-opacity="0.6"/><stop offset="1" stop-color="#EE7A2E" stop-opacity="0"/></radialGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="almond"><path d="M-72 0 Q0 -60 72 0 Q0 60 -72 0Z"/></clipPath>
+  <clipPath id="card"><rect width="1200" height="400" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1200" height="400" fill="url(#bg)"/>
+<g class="mono grid">
+<text x="2" y="13" textLength="1200" lengthAdjust="spacing">+.x.+..+.....*.+x#x.#.*+..+*.xx.+.....+x++*.+x+*.+#....+...x*+.xx+*#+x..x#*+...+.....+.*.++***+..*#.</text>
+<text x="2" y="29" textLength="1200" lengthAdjust="spacing">.+++x+...x#.+x..#***...x...........*x.+...*#++...+*..#+.+.+#*.+...+*++*#***.++...++.#+###..+..x#*+x*</text>
+<text x="2" y="45" textLength="1200" lengthAdjust="spacing">.x#*.+.*+*#..#....#*.*#x.+..#x+#.**.+++x+..#.+x#.#+++....*.+.x+++*.x++.+x.#.x++.+++#.*#+x#*....+..*#</text>
+<text x="2" y="61" textLength="1200" lengthAdjust="spacing">..x.*#.#.+#*..+..+..+..+x+.#*#.+.*+..#*+.#x......#x*.*.*+.+#+.++....++.++...+..+.+#.*.+*.+.#.*.x....</text>
+<text x="2" y="77" textLength="1200" lengthAdjust="spacing">..+..**.++++.++##++#+...++.+.+....++x+.x.*.+#..x.*#x.*.++***x#..+....*xxx.+.*.++x..+.+...#+.+..xx..+</text>
+<text x="2" y="93" textLength="1200" lengthAdjust="spacing">.+x..+...++++.#.##.+*#++.#.x.+#.*+*.+#+..+++..+*..*.#.#+..#x..+..*+#+++..#**x##+...+.x+.#.+.+.#+x+x.</text>
+<text x="2" y="109" textLength="1200" lengthAdjust="spacing">...#+.##+.....++x*...+...+#.+x*.++.+#**...#+x..#**#+..+.#.x.++.*+#x+.+x...+x.+x.++#x*+++#.+.+..+.#+.</text>
+<text x="2" y="125" textLength="1200" lengthAdjust="spacing">....*.+.#+*+..+#+.+.x#...#....#*.##+.#..x..+..+.#.#..**..+.#..#..*....#+.#.+#x+.++..#x#.++##.+.+#.*.</text>
+<text x="2" y="141" textLength="1200" lengthAdjust="spacing">*.x++.*...+..++#*#+..+.++.x..*x.*+x...++.*x+.#++*x#.+**#.+..#x#.*++.#.xx....+xx..+..+.*+...+x....++#</text>
+<text x="2" y="157" textLength="1200" lengthAdjust="spacing">+x..*#.....#.*.*+..+x#.x.+.++#.+*#..##+.#.#x*.*..**...+..+.#.x..*.x+x+.x.x+..x++.*+.+.....+.x...+.+.</text>
+<text x="2" y="173" textLength="1200" lengthAdjust="spacing">#.*#.*.#+##.*#....#+*.+#.+++...#.#.*.+x.*+x*.#x.*+#x......*+x#xx+...x.+#.+x.....+xx.x+.#+..x**.+.xx.</text>
+<text x="2" y="189" textLength="1200" lengthAdjust="spacing">x.#.+#.+.+.*.+#..x+x*.++.#*..*.+.++.+....*.++.*++x#.*.++.#.+*++#x.x#+*.*..x+.x.#...#.....x...x.**#.*</text>
+<text x="2" y="205" textLength="1200" lengthAdjust="spacing">##....**x*x+....+..++..+#+*x......+.*.*....#.++*.+.*+#+..+.x.*.*x...#.*..+#+.*+++..x.+.*x....x.+*+.+</text>
+<text x="2" y="221" textLength="1200" lengthAdjust="spacing">.*..+++.+.#..#..#*...x.....*.+x+.x..#.x..+.*..*.x++x..*.x+.+x..#.x*.+#.+.*#+.x+.+x*+.#.....#..+.....</text>
+<text x="2" y="237" textLength="1200" lengthAdjust="spacing">.++.#+.*....*x+x+#.x**+++.*.*+.+....++++.xx.#*.*#*.*x..#x+..+...#*.#x*.#**..+..*+++.+.+.+++*.*+xx*..</text>
+<text x="2" y="253" textLength="1200" lengthAdjust="spacing">#.xx.x.#+#++#..x.*.++....+*+*.+++#x*+++xx*..*+.+..#xx*#xxx.x...+.....#x.**x++.+.x#.x..*x#+..x##+..x.</text>
+<text x="2" y="269" textLength="1200" lengthAdjust="spacing">.....#.*...+.....*..x.+#+#...x*.+..*+..x...*.xx..*#*x+.#.*+x#*x+.*..x#*+.+.x**.***x+**.#..+*..#+x.+.</text>
+<text x="2" y="285" textLength="1200" lengthAdjust="spacing">+.*+.*.+x#*++x.....x.+..#..x*.x.+..#*+x+*.#.*#+.....x*+##.x..#+xx#..+.##..+.##*.*.x#...#.+x..++.+.+.</text>
+<text x="2" y="301" textLength="1200" lengthAdjust="spacing">.....#.#**.+.#*x+.*+x....+.*+..+*..++#.#.#..+++..###.+#..+#.*...*+..#.x.......x++.x.*x......*.**+.#+</text>
+<text x="2" y="317" textLength="1200" lengthAdjust="spacing">*+.*...x.+++..**+....*#++++.#+..+*.....xx+..*...+++...x*.x..*#..*+.#..+..#*#**.+##+.x.+..+..#.#x***.</text>
+<text x="2" y="333" textLength="1200" lengthAdjust="spacing">x+.++#x++.#++x.x#++++...+.++.+*xxx..++x+++.+.x..*+x++#+...*......+#.....x**+...+*.#.*..x+#x.**x.++.+</text>
+<text x="2" y="349" textLength="1200" lengthAdjust="spacing">.+.+**+..+.xx.#+**#..#..x+#.+#++...x.#.+...xx*#+.x#.+*.+#*+.#.*#*..+++..xx.#x..*+..+*x..+++x+#x.....</text>
+<text x="2" y="365" textLength="1200" lengthAdjust="spacing">..+*x*...+...+.#x.+..#x#.x+.#*+#*+x#+#+...+*+*+...#+x.+....*.+.++.x....+*..**....#.#+++..+#x.+x.*.++</text>
+<text x="2" y="381" textLength="1200" lengthAdjust="spacing">+..xx+...*+x.x.++.++..+.#.**.+..x..x.+*.x..#......+..+x.*x.+....*.+.*x.+.*.#.....*+.#.#..*x+...+#...</text>
+<text x="2" y="397" textLength="1200" lengthAdjust="spacing">.*++#x++....+...++++#.+*.x.*+..xx+.*.+...+..+.++....#...#x.+..+.#xx#x++...*+.x*#.**.+.*+.+.*+.xx*.##</text>
+</g>
+<g class="mono" filter="url(#glow)">
+<text class="t" x="606" y="205" text-anchor="middle" style="animation-delay:-9.000s">#</text>
+<text class="t" x="618" y="205" text-anchor="middle" style="animation-delay:-8.966s">*</text>
+<text class="t" x="618" y="221" text-anchor="middle" style="animation-delay:-8.964s">#</text>
+<text class="t" x="630" y="221" text-anchor="middle" style="animation-delay:-8.935s">*</text>
+<text class="t" x="642" y="221" text-anchor="middle" style="animation-delay:-8.903s">#</text>
+<text class="t" x="642" y="237" text-anchor="middle" style="animation-delay:-8.894s">*</text>
+<text class="t" x="654" y="237" text-anchor="middle" style="animation-delay:-8.872s">#</text>
+<text class="t" x="666" y="237" text-anchor="middle" style="animation-delay:-8.840s">*</text>
+<text class="t" x="666" y="253" text-anchor="middle" style="animation-delay:-8.825s">#</text>
+<text class="t" x="678" y="253" text-anchor="middle" style="animation-delay:-8.809s">*</text>
+<text class="t" x="690" y="253" text-anchor="middle" style="animation-delay:-8.777s">#</text>
+<text class="t" x="690" y="269" text-anchor="middle" style="animation-delay:-8.750s">*</text>
+<text class="t" x="702" y="269" text-anchor="middle" style="animation-delay:-8.746s">#</text>
+<text class="t" x="714" y="269" text-anchor="middle" style="animation-delay:-8.714s">*</text>
+<text class="t" x="726" y="269" text-anchor="middle" style="animation-delay:-8.681s">#</text>
+<text class="t" x="726" y="285" text-anchor="middle" style="animation-delay:-8.676s">*</text>
+<text class="t" x="738" y="285" text-anchor="middle" style="animation-delay:-8.649s">#</text>
+<text class="t" x="750" y="285" text-anchor="middle" style="animation-delay:-8.615s">*</text>
+<text class="t" x="750" y="301" text-anchor="middle" style="animation-delay:-8.595s">#</text>
+<text class="t" x="762" y="301" text-anchor="middle" style="animation-delay:-8.584s">*</text>
+<text class="t" x="774" y="301" text-anchor="middle" style="animation-delay:-8.550s">#</text>
+<text class="t" x="786" y="301" text-anchor="middle" style="animation-delay:-8.516s">*</text>
+<text class="t" x="786" y="317" text-anchor="middle" style="animation-delay:-8.509s">#</text>
+<text class="t" x="798" y="317" text-anchor="middle" style="animation-delay:-8.482s">*</text>
+<text class="t" x="810" y="317" text-anchor="middle" style="animation-delay:-8.449s">#</text>
+<text class="t" x="822" y="333" text-anchor="middle" style="animation-delay:-8.415s">*</text>
+<text class="t" x="834" y="333" text-anchor="middle" style="animation-delay:-8.381s">#</text>
+<text class="t" x="846" y="333" text-anchor="middle" style="animation-delay:-8.345s">*</text>
+<text class="t" x="858" y="333" text-anchor="middle" style="animation-delay:-8.309s">#</text>
+<text class="t" x="858" y="349" text-anchor="middle" style="animation-delay:-8.305s">*</text>
+<text class="t" x="870" y="349" text-anchor="middle" style="animation-delay:-8.275s">#</text>
+<text class="t" x="882" y="349" text-anchor="middle" style="animation-delay:-8.237s">*</text>
+<text class="t" x="894" y="349" text-anchor="middle" style="animation-delay:-8.201s">#</text>
+<text class="t" x="906" y="349" text-anchor="middle" style="animation-delay:-8.163s">*</text>
+<text class="t" x="906" y="365" text-anchor="middle" style="animation-delay:-8.161s">#</text>
+<text class="t" x="918" y="365" text-anchor="middle" style="animation-delay:-8.125s">*</text>
+<text class="t" x="930" y="365" text-anchor="middle" style="animation-delay:-8.086s">#</text>
+<text class="t" x="942" y="365" text-anchor="middle" style="animation-delay:-8.048s">*</text>
+<text class="t" x="954" y="365" text-anchor="middle" style="animation-delay:-8.008s">#</text>
+<text class="t" x="966" y="365" text-anchor="middle" style="animation-delay:-7.965s">*</text>
+<text class="t" x="978" y="365" text-anchor="middle" style="animation-delay:-7.922s">#</text>
+<text class="t" x="990" y="365" text-anchor="middle" style="animation-delay:-7.880s">*</text>
+<text class="t" x="1002" y="365" text-anchor="middle" style="animation-delay:-7.835s">#</text>
+<text class="t" x="1014" y="365" text-anchor="middle" style="animation-delay:-7.787s">*</text>
+<text class="t" x="1026" y="365" text-anchor="middle" style="animation-delay:-7.738s">#</text>
+<text class="t" x="1038" y="365" text-anchor="middle" style="animation-delay:-7.688s">*</text>
+<text class="t" x="1050" y="365" text-anchor="middle" style="animation-delay:-7.634s">#</text>
+<text class="t" x="1050" y="349" text-anchor="middle" style="animation-delay:-7.587s">*</text>
+<text class="t" x="1062" y="349" text-anchor="middle" style="animation-delay:-7.578s">#</text>
+<text class="t" x="1074" y="349" text-anchor="middle" style="animation-delay:-7.519s">*</text>
+<text class="t" x="1086" y="349" text-anchor="middle" style="animation-delay:-7.457s">#</text>
+<text class="t" x="1086" y="333" text-anchor="middle" style="animation-delay:-7.443s">*</text>
+<text class="t" x="1098" y="333" text-anchor="middle" style="animation-delay:-7.387s">#</text>
+<text class="t" x="1098" y="317" text-anchor="middle" style="animation-delay:-7.333s">*</text>
+<text class="t" x="1110" y="317" text-anchor="middle" style="animation-delay:-7.308s">#</text>
+<text class="t" x="1110" y="301" text-anchor="middle" style="animation-delay:-7.238s">*</text>
+<text class="t" x="1122" y="301" text-anchor="middle" style="animation-delay:-7.218s">#</text>
+<text class="t" x="1122" y="285" text-anchor="middle" style="animation-delay:-7.153s">*</text>
+<text class="t" x="1134" y="285" text-anchor="middle" style="animation-delay:-7.108s">#</text>
+<text class="t" x="1134" y="269" text-anchor="middle" style="animation-delay:-7.072s">*</text>
+<text class="t" x="1134" y="253" text-anchor="middle" style="animation-delay:-6.998s">#</text>
+<text class="t" x="1146" y="253" text-anchor="middle" style="animation-delay:-6.944s">*</text>
+<text class="t" x="1146" y="237" text-anchor="middle" style="animation-delay:-6.923s">#</text>
+<text class="t" x="1146" y="221" text-anchor="middle" style="animation-delay:-6.854s">*</text>
+<text class="t" x="1146" y="205" text-anchor="middle" style="animation-delay:-6.784s">#</text>
+<text class="t" x="1146" y="189" text-anchor="middle" style="animation-delay:-6.714s">*</text>
+<text class="t" x="1146" y="173" text-anchor="middle" style="animation-delay:-6.644s">#</text>
+<text class="t" x="1146" y="157" text-anchor="middle" style="animation-delay:-6.575s">*</text>
+<text class="t" x="1134" y="157" text-anchor="middle" style="animation-delay:-6.554s">#</text>
+<text class="t" x="1134" y="141" text-anchor="middle" style="animation-delay:-6.500s">*</text>
+<text class="t" x="1134" y="125" text-anchor="middle" style="animation-delay:-6.426s">#</text>
+<text class="t" x="1122" y="125" text-anchor="middle" style="animation-delay:-6.390s">*</text>
+<text class="t" x="1122" y="109" text-anchor="middle" style="animation-delay:-6.345s">#</text>
+<text class="t" x="1110" y="109" text-anchor="middle" style="animation-delay:-6.280s">*</text>
+<text class="t" x="1110" y="93" text-anchor="middle" style="animation-delay:-6.260s">#</text>
+<text class="t" x="1098" y="93" text-anchor="middle" style="animation-delay:-6.190s">*</text>
+<text class="t" x="1098" y="77" text-anchor="middle" style="animation-delay:-6.165s">#</text>
+<text class="t" x="1086" y="77" text-anchor="middle" style="animation-delay:-6.111s">*</text>
+<text class="t" x="1086" y="61" text-anchor="middle" style="animation-delay:-6.055s">#</text>
+<text class="t" x="1074" y="61" text-anchor="middle" style="animation-delay:-6.041s">*</text>
+<text class="t" x="1062" y="61" text-anchor="middle" style="animation-delay:-5.978s">#</text>
+<text class="t" x="1050" y="61" text-anchor="middle" style="animation-delay:-5.920s">*</text>
+<text class="t" x="1050" y="45" text-anchor="middle" style="animation-delay:-5.911s">#</text>
+<text class="t" x="1038" y="45" text-anchor="middle" style="animation-delay:-5.864s">*</text>
+<text class="t" x="1026" y="45" text-anchor="middle" style="animation-delay:-5.809s">#</text>
+<text class="t" x="1014" y="45" text-anchor="middle" style="animation-delay:-5.760s">*</text>
+<text class="t" x="1002" y="45" text-anchor="middle" style="animation-delay:-5.710s">#</text>
+<text class="t" x="990" y="45" text-anchor="middle" style="animation-delay:-5.663s">*</text>
+<text class="t" x="978" y="45" text-anchor="middle" style="animation-delay:-5.618s">#</text>
+<text class="t" x="966" y="45" text-anchor="middle" style="animation-delay:-5.575s">*</text>
+<text class="t" x="954" y="45" text-anchor="middle" style="animation-delay:-5.533s">#</text>
+<text class="t" x="942" y="45" text-anchor="middle" style="animation-delay:-5.490s">*</text>
+<text class="t" x="930" y="45" text-anchor="middle" style="animation-delay:-5.450s">#</text>
+<text class="t" x="918" y="45" text-anchor="middle" style="animation-delay:-5.411s">*</text>
+<text class="t" x="906" y="45" text-anchor="middle" style="animation-delay:-5.373s">#</text>
+<text class="t" x="906" y="61" text-anchor="middle" style="animation-delay:-5.337s">*</text>
+<text class="t" x="894" y="61" text-anchor="middle" style="animation-delay:-5.335s">#</text>
+<text class="t" x="882" y="61" text-anchor="middle" style="animation-delay:-5.296s">*</text>
+<text class="t" x="870" y="61" text-anchor="middle" style="animation-delay:-5.261s">#</text>
+<text class="t" x="858" y="61" text-anchor="middle" style="animation-delay:-5.222s">*</text>
+<text class="t" x="858" y="77" text-anchor="middle" style="animation-delay:-5.193s">#</text>
+<text class="t" x="846" y="77" text-anchor="middle" style="animation-delay:-5.189s">*</text>
+<text class="t" x="834" y="77" text-anchor="middle" style="animation-delay:-5.152s">#</text>
+<text class="t" x="822" y="77" text-anchor="middle" style="animation-delay:-5.117s">*</text>
+<text class="t" x="810" y="93" text-anchor="middle" style="animation-delay:-5.083s">#</text>
+<text class="t" x="798" y="93" text-anchor="middle" style="animation-delay:-5.049s">*</text>
+<text class="t" x="786" y="93" text-anchor="middle" style="animation-delay:-5.015s">#</text>
+<text class="t" x="786" y="109" text-anchor="middle" style="animation-delay:-4.988s">*</text>
+<text class="t" x="774" y="109" text-anchor="middle" style="animation-delay:-4.981s">#</text>
+<text class="t" x="762" y="109" text-anchor="middle" style="animation-delay:-4.948s">*</text>
+<text class="t" x="750" y="109" text-anchor="middle" style="animation-delay:-4.914s">#</text>
+<text class="t" x="750" y="125" text-anchor="middle" style="animation-delay:-4.903s">*</text>
+<text class="t" x="738" y="125" text-anchor="middle" style="animation-delay:-4.883s">#</text>
+<text class="t" x="726" y="125" text-anchor="middle" style="animation-delay:-4.849s">*</text>
+<text class="t" x="726" y="141" text-anchor="middle" style="animation-delay:-4.822s">#</text>
+<text class="t" x="714" y="141" text-anchor="middle" style="animation-delay:-4.817s">*</text>
+<text class="t" x="702" y="141" text-anchor="middle" style="animation-delay:-4.784s">#</text>
+<text class="t" x="690" y="141" text-anchor="middle" style="animation-delay:-4.752s">*</text>
+<text class="t" x="690" y="157" text-anchor="middle" style="animation-delay:-4.748s">#</text>
+<text class="t" x="678" y="157" text-anchor="middle" style="animation-delay:-4.721s">*</text>
+<text class="t" x="666" y="157" text-anchor="middle" style="animation-delay:-4.689s">#</text>
+<text class="t" x="666" y="173" text-anchor="middle" style="animation-delay:-4.673s">*</text>
+<text class="t" x="654" y="173" text-anchor="middle" style="animation-delay:-4.657s">#</text>
+<text class="t" x="642" y="173" text-anchor="middle" style="animation-delay:-4.626s">*</text>
+<text class="t" x="642" y="189" text-anchor="middle" style="animation-delay:-4.604s">#</text>
+<text class="t" x="630" y="189" text-anchor="middle" style="animation-delay:-4.595s">*</text>
+<text class="t" x="618" y="189" text-anchor="middle" style="animation-delay:-4.563s">#</text>
+<text class="t" x="618" y="205" text-anchor="middle" style="animation-delay:-4.534s">*</text>
+<text class="t" x="606" y="205" text-anchor="middle" style="animation-delay:-4.532s">#</text>
+<text class="t" x="594" y="205" text-anchor="middle" style="animation-delay:-4.498s">*</text>
+<text class="t" x="582" y="205" text-anchor="middle" style="animation-delay:-4.466s">#</text>
+<text class="t" x="582" y="221" text-anchor="middle" style="animation-delay:-4.464s">*</text>
+<text class="t" x="570" y="221" text-anchor="middle" style="animation-delay:-4.435s">#</text>
+<text class="t" x="558" y="221" text-anchor="middle" style="animation-delay:-4.403s">*</text>
+<text class="t" x="558" y="237" text-anchor="middle" style="animation-delay:-4.394s">#</text>
+<text class="t" x="546" y="237" text-anchor="middle" style="animation-delay:-4.372s">*</text>
+<text class="t" x="534" y="237" text-anchor="middle" style="animation-delay:-4.340s">#</text>
+<text class="t" x="534" y="253" text-anchor="middle" style="animation-delay:-4.325s">*</text>
+<text class="t" x="522" y="253" text-anchor="middle" style="animation-delay:-4.309s">#</text>
+<text class="t" x="510" y="253" text-anchor="middle" style="animation-delay:-4.277s">*</text>
+<text class="t" x="510" y="269" text-anchor="middle" style="animation-delay:-4.250s">#</text>
+<text class="t" x="498" y="269" text-anchor="middle" style="animation-delay:-4.246s">*</text>
+<text class="t" x="486" y="269" text-anchor="middle" style="animation-delay:-4.214s">#</text>
+<text class="t" x="474" y="269" text-anchor="middle" style="animation-delay:-4.181s">*</text>
+<text class="t" x="474" y="285" text-anchor="middle" style="animation-delay:-4.176s">#</text>
+<text class="t" x="462" y="285" text-anchor="middle" style="animation-delay:-4.149s">*</text>
+<text class="t" x="450" y="285" text-anchor="middle" style="animation-delay:-4.115s">#</text>
+<text class="t" x="450" y="301" text-anchor="middle" style="animation-delay:-4.095s">*</text>
+<text class="t" x="438" y="301" text-anchor="middle" style="animation-delay:-4.084s">#</text>
+<text class="t" x="426" y="301" text-anchor="middle" style="animation-delay:-4.050s">*</text>
+<text class="t" x="414" y="301" text-anchor="middle" style="animation-delay:-4.016s">#</text>
+<text class="t" x="414" y="317" text-anchor="middle" style="animation-delay:-4.010s">*</text>
+<text class="t" x="402" y="317" text-anchor="middle" style="animation-delay:-3.982s">#</text>
+<text class="t" x="390" y="317" text-anchor="middle" style="animation-delay:-3.949s">*</text>
+<text class="t" x="378" y="333" text-anchor="middle" style="animation-delay:-3.915s">#</text>
+<text class="t" x="366" y="333" text-anchor="middle" style="animation-delay:-3.881s">*</text>
+<text class="t" x="354" y="333" text-anchor="middle" style="animation-delay:-3.845s">#</text>
+<text class="t" x="342" y="333" text-anchor="middle" style="animation-delay:-3.809s">*</text>
+<text class="t" x="342" y="349" text-anchor="middle" style="animation-delay:-3.805s">#</text>
+<text class="t" x="330" y="349" text-anchor="middle" style="animation-delay:-3.776s">*</text>
+<text class="t" x="318" y="349" text-anchor="middle" style="animation-delay:-3.737s">#</text>
+<text class="t" x="306" y="349" text-anchor="middle" style="animation-delay:-3.701s">*</text>
+<text class="t" x="294" y="349" text-anchor="middle" style="animation-delay:-3.663s">#</text>
+<text class="t" x="294" y="365" text-anchor="middle" style="animation-delay:-3.661s">*</text>
+<text class="t" x="282" y="365" text-anchor="middle" style="animation-delay:-3.625s">#</text>
+<text class="t" x="270" y="365" text-anchor="middle" style="animation-delay:-3.587s">*</text>
+<text class="t" x="258" y="365" text-anchor="middle" style="animation-delay:-3.548s">#</text>
+<text class="t" x="246" y="365" text-anchor="middle" style="animation-delay:-3.508s">*</text>
+<text class="t" x="234" y="365" text-anchor="middle" style="animation-delay:-3.465s">#</text>
+<text class="t" x="222" y="365" text-anchor="middle" style="animation-delay:-3.422s">*</text>
+<text class="t" x="210" y="365" text-anchor="middle" style="animation-delay:-3.379s">#</text>
+<text class="t" x="198" y="365" text-anchor="middle" style="animation-delay:-3.335s">*</text>
+<text class="t" x="186" y="365" text-anchor="middle" style="animation-delay:-3.287s">#</text>
+<text class="t" x="174" y="365" text-anchor="middle" style="animation-delay:-3.238s">*</text>
+<text class="t" x="162" y="365" text-anchor="middle" style="animation-delay:-3.188s">#</text>
+<text class="t" x="150" y="365" text-anchor="middle" style="animation-delay:-3.134s">*</text>
+<text class="t" x="150" y="349" text-anchor="middle" style="animation-delay:-3.087s">#</text>
+<text class="t" x="138" y="349" text-anchor="middle" style="animation-delay:-3.078s">*</text>
+<text class="t" x="126" y="349" text-anchor="middle" style="animation-delay:-3.019s">#</text>
+<text class="t" x="114" y="349" text-anchor="middle" style="animation-delay:-2.957s">*</text>
+<text class="t" x="114" y="333" text-anchor="middle" style="animation-delay:-2.943s">#</text>
+<text class="t" x="102" y="333" text-anchor="middle" style="animation-delay:-2.887s">*</text>
+<text class="t" x="102" y="317" text-anchor="middle" style="animation-delay:-2.833s">#</text>
+<text class="t" x="90" y="317" text-anchor="middle" style="animation-delay:-2.808s">*</text>
+<text class="t" x="90" y="301" text-anchor="middle" style="animation-delay:-2.738s">#</text>
+<text class="t" x="78" y="301" text-anchor="middle" style="animation-delay:-2.718s">*</text>
+<text class="t" x="78" y="285" text-anchor="middle" style="animation-delay:-2.653s">#</text>
+<text class="t" x="66" y="285" text-anchor="middle" style="animation-delay:-2.608s">*</text>
+<text class="t" x="66" y="269" text-anchor="middle" style="animation-delay:-2.572s">#</text>
+<text class="t" x="66" y="253" text-anchor="middle" style="animation-delay:-2.497s">*</text>
+<text class="t" x="54" y="253" text-anchor="middle" style="animation-delay:-2.443s">#</text>
+<text class="t" x="54" y="237" text-anchor="middle" style="animation-delay:-2.423s">*</text>
+<text class="t" x="54" y="221" text-anchor="middle" style="animation-delay:-2.353s">#</text>
+<text class="t" x="54" y="205" text-anchor="middle" style="animation-delay:-2.284s">*</text>
+<text class="t" x="54" y="189" text-anchor="middle" style="animation-delay:-2.214s">#</text>
+<text class="t" x="54" y="173" text-anchor="middle" style="animation-delay:-2.144s">*</text>
+<text class="t" x="54" y="157" text-anchor="middle" style="animation-delay:-2.075s">#</text>
+<text class="t" x="66" y="157" text-anchor="middle" style="animation-delay:-2.054s">*</text>
+<text class="t" x="66" y="141" text-anchor="middle" style="animation-delay:-2.000s">#</text>
+<text class="t" x="66" y="125" text-anchor="middle" style="animation-delay:-1.926s">*</text>
+<text class="t" x="78" y="125" text-anchor="middle" style="animation-delay:-1.890s">#</text>
+<text class="t" x="78" y="109" text-anchor="middle" style="animation-delay:-1.845s">*</text>
+<text class="t" x="90" y="109" text-anchor="middle" style="animation-delay:-1.780s">#</text>
+<text class="t" x="90" y="93" text-anchor="middle" style="animation-delay:-1.760s">*</text>
+<text class="t" x="102" y="93" text-anchor="middle" style="animation-delay:-1.690s">#</text>
+<text class="t" x="102" y="77" text-anchor="middle" style="animation-delay:-1.665s">*</text>
+<text class="t" x="114" y="77" text-anchor="middle" style="animation-delay:-1.611s">#</text>
+<text class="t" x="114" y="61" text-anchor="middle" style="animation-delay:-1.555s">*</text>
+<text class="t" x="126" y="61" text-anchor="middle" style="animation-delay:-1.541s">#</text>
+<text class="t" x="138" y="61" text-anchor="middle" style="animation-delay:-1.478s">*</text>
+<text class="t" x="150" y="61" text-anchor="middle" style="animation-delay:-1.420s">#</text>
+<text class="t" x="150" y="45" text-anchor="middle" style="animation-delay:-1.411s">*</text>
+<text class="t" x="162" y="45" text-anchor="middle" style="animation-delay:-1.364s">#</text>
+<text class="t" x="174" y="45" text-anchor="middle" style="animation-delay:-1.309s">*</text>
+<text class="t" x="186" y="45" text-anchor="middle" style="animation-delay:-1.260s">#</text>
+<text class="t" x="198" y="45" text-anchor="middle" style="animation-delay:-1.210s">*</text>
+<text class="t" x="210" y="45" text-anchor="middle" style="animation-delay:-1.163s">#</text>
+<text class="t" x="222" y="45" text-anchor="middle" style="animation-delay:-1.118s">*</text>
+<text class="t" x="234" y="45" text-anchor="middle" style="animation-delay:-1.076s">#</text>
+<text class="t" x="246" y="45" text-anchor="middle" style="animation-delay:-1.033s">*</text>
+<text class="t" x="258" y="45" text-anchor="middle" style="animation-delay:-0.990s">#</text>
+<text class="t" x="270" y="45" text-anchor="middle" style="animation-delay:-0.950s">*</text>
+<text class="t" x="282" y="45" text-anchor="middle" style="animation-delay:-0.911s">#</text>
+<text class="t" x="294" y="45" text-anchor="middle" style="animation-delay:-0.873s">*</text>
+<text class="t" x="294" y="61" text-anchor="middle" style="animation-delay:-0.837s">#</text>
+<text class="t" x="306" y="61" text-anchor="middle" style="animation-delay:-0.835s">*</text>
+<text class="t" x="318" y="61" text-anchor="middle" style="animation-delay:-0.796s">#</text>
+<text class="t" x="330" y="61" text-anchor="middle" style="animation-delay:-0.761s">*</text>
+<text class="t" x="342" y="61" text-anchor="middle" style="animation-delay:-0.722s">#</text>
+<text class="t" x="342" y="77" text-anchor="middle" style="animation-delay:-0.693s">*</text>
+<text class="t" x="354" y="77" text-anchor="middle" style="animation-delay:-0.688s">#</text>
+<text class="t" x="366" y="77" text-anchor="middle" style="animation-delay:-0.652s">*</text>
+<text class="t" x="378" y="77" text-anchor="middle" style="animation-delay:-0.617s">#</text>
+<text class="t" x="390" y="93" text-anchor="middle" style="animation-delay:-0.583s">*</text>
+<text class="t" x="402" y="93" text-anchor="middle" style="animation-delay:-0.549s">#</text>
+<text class="t" x="414" y="93" text-anchor="middle" style="animation-delay:-0.515s">*</text>
+<text class="t" x="414" y="109" text-anchor="middle" style="animation-delay:-0.488s">#</text>
+<text class="t" x="426" y="109" text-anchor="middle" style="animation-delay:-0.482s">*</text>
+<text class="t" x="438" y="109" text-anchor="middle" style="animation-delay:-0.448s">#</text>
+<text class="t" x="450" y="109" text-anchor="middle" style="animation-delay:-0.414s">*</text>
+<text class="t" x="450" y="125" text-anchor="middle" style="animation-delay:-0.403s">#</text>
+<text class="t" x="462" y="125" text-anchor="middle" style="animation-delay:-0.383s">*</text>
+<text class="t" x="474" y="125" text-anchor="middle" style="animation-delay:-0.349s">#</text>
+<text class="t" x="474" y="141" text-anchor="middle" style="animation-delay:-0.322s">*</text>
+<text class="t" x="486" y="141" text-anchor="middle" style="animation-delay:-0.317s">#</text>
+<text class="t" x="498" y="141" text-anchor="middle" style="animation-delay:-0.284s">*</text>
+<text class="t" x="510" y="141" text-anchor="middle" style="animation-delay:-0.252s">#</text>
+<text class="t" x="510" y="157" text-anchor="middle" style="animation-delay:-0.248s">*</text>
+<text class="t" x="522" y="157" text-anchor="middle" style="animation-delay:-0.220s">#</text>
+<text class="t" x="534" y="157" text-anchor="middle" style="animation-delay:-0.189s">*</text>
+<text class="t" x="534" y="173" text-anchor="middle" style="animation-delay:-0.173s">#</text>
+<text class="t" x="546" y="173" text-anchor="middle" style="animation-delay:-0.157s">*</text>
+<text class="t" x="558" y="173" text-anchor="middle" style="animation-delay:-0.126s">#</text>
+<text class="t" x="558" y="189" text-anchor="middle" style="animation-delay:-0.104s">*</text>
+<text class="t" x="570" y="189" text-anchor="middle" style="animation-delay:-0.095s">#</text>
+<text class="t" x="582" y="189" text-anchor="middle" style="animation-delay:-0.063s">*</text>
+<text class="t" x="582" y="205" text-anchor="middle" style="animation-delay:-0.034s">#</text>
+<text class="t" x="594" y="205" text-anchor="middle" style="animation-delay:-0.031s">*</text>
+</g>
+<ellipse cx="600" cy="225" rx="430" ry="175" fill="url(#calm)"/>
+<g transform="translate(600 118)" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round">
+<g class="lid"><path d="M-72 0 Q0 44 72 0"/><line x1="-46.1" y1="13.0" x2="-51.9" y2="27.9"/><line x1="-23.0" y1="19.7" x2="-26.1" y2="35.4"/><line x1="0.0" y1="22.0" x2="0.0" y2="38.0"/><line x1="23.0" y1="19.7" x2="26.1" y2="35.4"/><line x1="46.1" y1="13.0" x2="51.9" y2="27.9"/></g>
+<g class="open"><path d="M-72 0 Q0 -60 72 0 Q0 60 -72 0Z"/><g clip-path="url(#almond)" stroke="none"><g class="pupil"><circle r="22" fill="#fff"/><circle r="10" fill="#B8430F"/><circle cx="5" cy="-5" r="3" fill="#fff"/></g></g></g>
+</g>
+<text x="600" y="278" text-anchor="middle" class="title">Rufus Smith</text>
+<text x="600" y="328" text-anchor="middle" class="mono sub">robotics &amp; ai @ ucl · ai apps, cv, automation</text>
+</g></svg>
